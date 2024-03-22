@@ -2,7 +2,7 @@
 
 ### Powders
 * [Chocolate](https://github.com/CrazyAmphibian/Electrum/wiki/Chocolate)
-* Electrum
+* [Electrum](https://github.com/CrazyAmphibian/Electrum/wiki/Electrum)
 
 ***
 
