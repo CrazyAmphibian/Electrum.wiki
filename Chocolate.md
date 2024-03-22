@@ -1,0 +1,14 @@
+Chocolate is a powder material that can be consumed on its own to receive the Cozy effect, or mixed with water for higher potency.
+
+## Reactions
+* Electrum + Soil -> **Chocolate (x2)**
+* **Chocolate** + Swamp -> Hot Chocolate
+* **Chocolate** + Salt Water -> Hot Chocolate
+* **Chocolate** + Chilly Water -> Hot Chocolate
+
+## Effects
+* Cozy, 0.15 seconds per pixel
+
+## Technical
+material name: `el_cocoa_dust`  
+wang color: `CF73492c`  
