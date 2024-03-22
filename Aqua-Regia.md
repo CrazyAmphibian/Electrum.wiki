@@ -9,7 +9,7 @@ Aqua Regia is a precursor to [Electrum](https://github.com/CrazyAmphibian/Electr
 * **Aqua Regia** + blood + worm blood -> blood mixture + smoke
 * **Aqua Regia** + Sulphur -> **Aqua Regia** + gunpowder
 * **Aqua Regia** + Polymorphine -> Destabalized polymorphine + smoke
-* **Aqua Regia** + metal dust -> reinforcement liquid
+* **Aqua Regia** + metal dust -> [reinforcement liquid](https://github.com/CrazyAmphibian/Electrum/wiki/Reinforcement-Liquid)
 
 ## Effects
 Ingested: Poisoned, .15 seconds per pixel  
