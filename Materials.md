@@ -13,4 +13,4 @@
 * Blood Mixture
 * Destabalized polymorphine
 * [Hot chocolate](https://github.com/CrazyAmphibian/Electrum/wiki/Hot-Chocolate)
-* Reinforcement liquid
+* [Reinforcement liquid](https://github.com/CrazyAmphibian/Electrum/wiki/Reinforcement-Liquid)
