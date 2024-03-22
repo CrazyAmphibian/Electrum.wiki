@@ -4,6 +4,6 @@ Cozy gives the user a 20% damage resistance to ALL sources of damage, which is i
 
 ## Sources
 * [chocolate](https://github.com/CrazyAmphibian/Electrum/wiki/Chocolate)
- * Ingest: .15 seconds per pixel
+  * Ingest: .15 seconds per pixel
 * [hot chocolate](https://github.com/CrazyAmphibian/Electrum/wiki/Hot-Chocolate)
- * Ingest: .3 seconds per pixel
+  * Ingest: .3 seconds per pixel
