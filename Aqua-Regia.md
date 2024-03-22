@@ -5,8 +5,8 @@ Aqua Regia is a precursor to [Electrum](https://github.com/CrazyAmphibian/Electr
 * **Aqua Regia** + Gold + Silver -> [Electrum (2x)](https://github.com/CrazyAmphibian/Electrum/wiki/Electrum) + Smoke
 * **Aqua Regia** + blood -> **Aqua Regia** + worm blood
 * **Aqua Regia** + worm blood -> **Aqua Regia** + blood
-* **Aqua Regia** + berserkium (2x) -> concentrated mana + blood mixture + smoke
-* **Aqua Regia** + blood + worm blood -> blood mixture + smoke
+* **Aqua Regia** + berserkium (2x) -> concentrated mana + [blood mixture](https://github.com/CrazyAmphibian/Electrum/wiki/Blood-Mixture) + smoke
+* **Aqua Regia** + blood + worm blood -> [blood mixture](https://github.com/CrazyAmphibian/Electrum/wiki/Blood-Mixture) + smoke
 * **Aqua Regia** + Sulphur -> **Aqua Regia** + gunpowder
 * **Aqua Regia** + Polymorphine -> Destabalized polymorphine + smoke
 * **Aqua Regia** + metal dust -> [reinforcement liquid](https://github.com/CrazyAmphibian/Electrum/wiki/Reinforcement-Liquid)
