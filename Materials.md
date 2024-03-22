@@ -8,7 +8,7 @@
 
 
 ### Liquids
-* Antipolymorph fluid
+* [Antipolymorph fluid](https://github.com/CrazyAmphibian/Electrum/wiki/Antipolymorph-Fluid)
 * [Aqua Regia](https://github.com/CrazyAmphibian/Electrum/wiki/Aqua-Regia)
 * [blood mixture](https://github.com/CrazyAmphibian/Electrum/wiki/Blood-Mixture)
 * Destabalized polymorphine
