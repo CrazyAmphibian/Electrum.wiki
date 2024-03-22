@@ -1,7 +1,7 @@
 ## Materials
 
 ### Powders
-* Chocolate
+* [Chocolate](https://github.com/CrazyAmphibian/Electrum/wiki/Chocolate)
 * Electrum
 
 ***
