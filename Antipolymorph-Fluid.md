@@ -1,7 +1,7 @@
 Antipolymorph Fluid is a powerful end-result material of alchemy, allowing the consumer to briefly become immune to becoming polymorphed
 
 ## Reactions
-* Destabalized polymorphine + [Electrum](https://github.com/CrazyAmphibian/Electrum/wiki/Electrum) -> **Antipolymorph Fluid** + smoke
+* [Destabalized polymorphine](https://github.com/CrazyAmphibian/Electrum/wiki/Destabalized-Polymorphine) + [Electrum](https://github.com/CrazyAmphibian/Electrum/wiki/Electrum) -> **Antipolymorph Fluid** + smoke
 * **Antipolymorph Fluid** + [magic_polymorph] -> smoke (x2)
 * **Antipolymorph Fluid** + [magic_polymorph] (x2) -> smoke (x3)
 
