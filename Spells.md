@@ -1,10 +1,14 @@
 This mod adds a few spells for use, mostly assisting in alchemy
 
 ## Projectile spells
-* Potion Summoner
-* Potion Summoner
-* Potion Summoner
+* Summon Wolf
 
+## Other spells
+* Potion Summoner
+* Potion Filler
+* Pouch Summoner
+* Pouch Filler
+* Stirer
 
 
 
