@@ -3,11 +3,11 @@ Chocolate is a powder material that can be consumed on its own to receive the Co
 ## Reactions
 * [Electrum](https://github.com/CrazyAmphibian/Electrum/wiki/Electrum) + Soil -> **Chocolate (x2)**
 * **Chocolate** + Swamp -> Hot Chocolate
-* **Chocolate** + Salt Water -> Hot Chocolate
+* **Chocolate** + Brine -> Hot Chocolate
 * **Chocolate** + Chilly Water -> Hot Chocolate
 
 ## Effects
-* Cozy, 0.15 seconds per pixel
+Ingested: Cozy, 0.15 seconds per pixel
 
 ## Technical
 material name: `el_cocoa_dust`  
