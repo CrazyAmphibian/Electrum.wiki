@@ -1,4 +1,4 @@
-Chocolate is a powder material that can be consumed on its own to receive the Cozy effect, or mixed with water for higher potency.
+Chocolate is a powder material that can be consumed on its own to receive the [Cozy](https://github.com/CrazyAmphibian/Electrum/wiki/Cozy) effect, or mixed with water for higher potency.
 
 ## Reactions
 * [Electrum](https://github.com/CrazyAmphibian/Electrum/wiki/Electrum) + Soil -> **Chocolate (x2)**
@@ -8,7 +8,7 @@ Chocolate is a powder material that can be consumed on its own to receive the Co
 * **Chocolate** + Chilly Water -> [Hot Chocolate](https://github.com/CrazyAmphibian/Electrum/wiki/Hot-Chocolate)
 
 ## Effects
-Ingested: Cozy, 0.15 seconds per pixel
+Ingested: [Cozy](https://github.com/CrazyAmphibian/Electrum/wiki/Cozy), 0.15 seconds per pixel
 
 ## Technical
 material name: `el_cocoa_dust`  
