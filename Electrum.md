@@ -15,3 +15,7 @@ Electrum is a powder material used for many alchemical reactions.
 ## Technical
 material name: `el_electrum`  
 wang color: `CF9C8F31`  
+
+## Reactions (OVERCAST)
+the following reactions are only available while the mod OVERCAST is also installed
+* **Electrum (2x)** + Anomalous Fluid -> Toxic gold + Brass + smoke
