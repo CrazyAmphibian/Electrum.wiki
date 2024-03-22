@@ -5,7 +5,7 @@ Electrum is a powder material used for many alchemical reactions.
 ## Reactions
 * [Aqua Regia](https://github.com/CrazyAmphibian/Electrum/wiki/Aqua-Regia) + Silver + Gold -> **Electrum (2x)** + Smoke
 * **Electrum (2x)** + Lava -> Lava + Gold + Silver
-* **Electrum** + Concentrated Mana + Blood Mixture -> Berserkium + Smoke (2x)
+* **Electrum** + Concentrated Mana + [Blood Mixture](https://github.com/CrazyAmphibian/Electrum/wiki/Blood-Mixture) -> Berserkium + Smoke (2x)
 * **Electrum** + Soil -> [Chocolate (2x)](https://github.com/CrazyAmphibian/Electrum/wiki/Chocolate)
 * **Electrum** + Mud (2x) -> Hot Chocolate (3x)
 * **Electrum** + Destabalized Polymorphine -> Antipolymorph fluid + Smoke
