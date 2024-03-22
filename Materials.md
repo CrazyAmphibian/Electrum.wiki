@@ -10,7 +10,7 @@
 ### Liquids
 * Antipolymorph fluid
 * [Aqua Regia](https://github.com/CrazyAmphibian/Electrum/wiki/Aqua-Regia)
-* Blood Mixture
+* [blood mixture](https://github.com/CrazyAmphibian/Electrum/wiki/Blood-Mixture)
 * Destabalized polymorphine
 * [Hot chocolate](https://github.com/CrazyAmphibian/Electrum/wiki/Hot-Chocolate)
 * [Reinforcement liquid](https://github.com/CrazyAmphibian/Electrum/wiki/Reinforcement-Liquid)
